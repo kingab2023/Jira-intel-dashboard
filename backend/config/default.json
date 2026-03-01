@@ -1,0 +1,9 @@
+{
+  "jira": {
+    "clientId": "YOUR_CLIENT_ID",
+    "clientSecret": "YOUR_CLIENT_SECRET",
+    "redirectUri": "http://localhost:4000/api/jira/callback",
+    "baseUrl": "https://api.atlassian.com"
+  },
+  "sessionSecret": "change_this_secret"
+}
